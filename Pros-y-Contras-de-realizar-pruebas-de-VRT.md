@@ -10,5 +10,5 @@
  - Si los objetos o elementos cambian de posición dentro de la pantalla, puede generar bugs que no son reales.
  - Requiere que algunas etapas tengan intervención de un humano para definir si los hallazgos de estas pruebas corresponden a problemas de interfaz.
  - No es recomendable utilizar este tipo de pruebas si las aplicaciones objeto de dicho tipo de testing cambian radicalmente de versión.
-
+ - Kraken cuando se encuentra con una prueba fallida, se detiene, y tenemos que resolver ese caso fallido para luego seguir con el resto de pruebas. Es mejor que el programa siga corriendo las pruebas para identificar cuales son el total de pruebas que no pasaron para hacer debugging, delegando entre varias personas del equipo.
 
